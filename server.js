@@ -34,6 +34,10 @@ app.get('/api/data', (req, res) => {
     res.json(savedData);
 });
 
+app.get('/', (req, res) => {
+    res.redirect('/api/data');
+});
+
 const PORT = process.env.PORT || 3000;
 app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
 
